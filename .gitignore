@@ -1,0 +1,12 @@
+# Generated intermediate & large binary media files (rebuilt by GitHub Actions)
+audio/lines/
+audio/master_raw.wav
+audio/master_audio.wav
+hyperframes_app/assets/
+output/clips/
+output/*.mp4
+hyperframes_app/.hyperframes/
+__pycache__/
+*.pyc
+.DS_Store
+.venv/

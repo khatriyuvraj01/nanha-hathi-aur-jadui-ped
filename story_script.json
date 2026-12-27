@@ -1,0 +1,158 @@
+{
+  "title": "नन्हा हाथी और जादुई पेड़",
+  "subtitle": "सीख: दूसरों की मदद करने से सच्ची खुशी मिलती है!",
+  "width": 1920,
+  "height": 1080,
+  "fps": 30,
+  "scene_duration": 10.0,
+  "transition_duration": 0.8,
+  "voices": {
+    "narrator": {
+      "label": "कथावाचक",
+      "voice": "hi-IN-SwaraNeural",
+      "rate": "-6%",
+      "pitch": "-2Hz",
+      "badge_color": [255, 196, 61]
+    },
+    "golu": {
+      "label": "गोलू",
+      "voice": "hi-IN-SwaraNeural",
+      "rate": "+6%",
+      "pitch": "+22Hz",
+      "badge_color": [96, 178, 255]
+    },
+    "tree": {
+      "label": "जादुई पेड़",
+      "voice": "hi-IN-MadhurNeural",
+      "rate": "-10%",
+      "pitch": "-16Hz",
+      "badge_color": [74, 210, 128]
+    },
+    "bird": {
+      "label": "चिड़िया",
+      "voice": "hi-IN-SwaraNeural",
+      "rate": "+10%",
+      "pitch": "+38Hz",
+      "badge_color": [255, 145, 200]
+    },
+    "mom": {
+      "label": "माँ हाथी",
+      "voice": "hi-IN-SwaraNeural",
+      "rate": "-8%",
+      "pitch": "-8Hz",
+      "badge_color": [244, 114, 182]
+    }
+  },
+  "scenes": [
+    {
+      "id": 1,
+      "title": "गोलू का जंगल",
+      "image": "assets/scenes/scene_1.jpg",
+      "camera": "tilt_down_zoom_in",
+      "particles": "sunbeams_butterflies",
+      "sfx": "forest_birds",
+      "lines": [
+        {
+          "speaker": "narrator",
+          "text": "एक सुंदर जंगल में गोलू नाम का नन्हा हाथी रहता था।",
+          "start_offset": 1.2
+        }
+      ]
+    },
+    {
+      "id": 2,
+      "title": "जादुई पेड़",
+      "image": "assets/scenes/scene_2.jpg",
+      "camera": "pan_right_push_in",
+      "particles": "magic_gold",
+      "sfx": "magic_sparkle",
+      "lines": [
+        {
+          "speaker": "golu",
+          "text": "अरे वाह! कितना सुंदर पेड़ है!",
+          "start_offset": 0.9
+        },
+        {
+          "speaker": "tree",
+          "text": "नमस्ते गोलू! मेरे पास तुम्हारे लिए एक जादू है!",
+          "start_offset": 4.2
+        }
+      ]
+    },
+    {
+      "id": 3,
+      "title": "चिड़िया की परेशानी",
+      "image": "assets/scenes/scene_3.jpg",
+      "camera": "tender_zoom_in",
+      "particles": "gentle_dust",
+      "sfx": "sad_chirp",
+      "lines": [
+        {
+          "speaker": "bird",
+          "text": "गोलू! मेरा घोंसला नीचे गिर गया है। मेरी मदद करो!",
+          "start_offset": 0.8
+        },
+        {
+          "speaker": "golu",
+          "text": "चिंता मत करो, मैं मदद करूँगा!",
+          "start_offset": 5.5
+        }
+      ]
+    },
+    {
+      "id": 4,
+      "title": "गोलू की मदद",
+      "image": "assets/scenes/scene_4.jpg",
+      "camera": "lift_up_zoom_in",
+      "particles": "happy_sparkles",
+      "sfx": "happy_bells",
+      "lines": [
+        {
+          "speaker": "bird",
+          "text": "धन्यवाद गोलू! तुम बहुत अच्छे हो!",
+          "start_offset": 2.4
+        }
+      ]
+    },
+    {
+      "id": 5,
+      "title": "सुनहरा इनाम",
+      "image": "assets/scenes/scene_5.jpg",
+      "camera": "magic_push_in",
+      "particles": "golden_swirl",
+      "sfx": "golden_reward",
+      "lines": [
+        {
+          "speaker": "tree",
+          "text": "गोलू, तुम्हारे अच्छे काम के लिए यह उपहार!",
+          "start_offset": 0.9
+        },
+        {
+          "speaker": "golu",
+          "text": "वाह! धन्यवाद!",
+          "start_offset": 5.8
+        }
+      ]
+    },
+    {
+      "id": 6,
+      "title": "कहानी की सीख",
+      "image": "assets/scenes/scene_6.jpg",
+      "camera": "pull_out_family",
+      "particles": "celebration_petals",
+      "sfx": "ending_chime",
+      "lines": [
+        {
+          "speaker": "mom",
+          "text": "बेटा, दूसरों की मदद करना सबसे अच्छी बात है।",
+          "start_offset": 0.6
+        },
+        {
+          "speaker": "narrator",
+          "text": "सीख: दूसरों की मदद करने से सच्ची खुशी मिलती है!",
+          "start_offset": 4.2
+        }
+      ]
+    }
+  ]
+}

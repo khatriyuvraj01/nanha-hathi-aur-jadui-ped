@@ -1,0 +1,625 @@
+[
+  {
+    "scene_id": 1,
+    "speaker": "narrator",
+    "label": "कथावाचक",
+    "badge_color": [
+      255,
+      196,
+      61
+    ],
+    "text": "एक सुंदर जंगल में गोलू नाम का नन्हा हाथी रहता था।",
+    "start": 1.2,
+    "end": 5.114,
+    "duration": 3.914,
+    "whisper_transcript": "एक सुंदर जंगल में गोलू नाम का नन्हा हाथी रहता था।",
+    "words": [
+      {
+        "word": "एक",
+        "start": 1.2,
+        "end": 1.68,
+        "whisper_word": "एक"
+      },
+      {
+        "word": "सुंदर",
+        "start": 1.68,
+        "end": 2.12,
+        "whisper_word": "सुंदर"
+      },
+      {
+        "word": "जंगल",
+        "start": 2.12,
+        "end": 2.56,
+        "whisper_word": "जंगल"
+      },
+      {
+        "word": "में",
+        "start": 2.56,
+        "end": 2.82,
+        "whisper_word": "में"
+      },
+      {
+        "word": "गोलू",
+        "start": 2.82,
+        "end": 3.26,
+        "whisper_word": "गोलू"
+      },
+      {
+        "word": "नाम",
+        "start": 3.26,
+        "end": 3.6,
+        "whisper_word": "नाम"
+      },
+      {
+        "word": "का",
+        "start": 3.6,
+        "end": 3.8,
+        "whisper_word": "का"
+      },
+      {
+        "word": "नन्हा",
+        "start": 3.8,
+        "end": 4.28,
+        "whisper_word": "नन्हा"
+      },
+      {
+        "word": "हाथी",
+        "start": 4.28,
+        "end": 4.68,
+        "whisper_word": "हाथी"
+      },
+      {
+        "word": "रहता",
+        "start": 4.68,
+        "end": 5.24,
+        "whisper_word": "रहता"
+      },
+      {
+        "word": "था।",
+        "start": 5.24,
+        "end": 5.46,
+        "whisper_word": "था।"
+      }
+    ]
+  },
+  {
+    "scene_id": 2,
+    "speaker": "golu",
+    "label": "गोलू",
+    "badge_color": [
+      96,
+      178,
+      255
+    ],
+    "text": "अरे वाह! कितना सुंदर पेड़ है!",
+    "start": 10.9,
+    "end": 13.85,
+    "duration": 2.95,
+    "whisper_transcript": "अरे वा! कितना सुंदर पेड है!",
+    "words": [
+      {
+        "word": "अरे",
+        "start": 10.9,
+        "end": 11.36,
+        "whisper_word": "अरे"
+      },
+      {
+        "word": "वाह!",
+        "start": 11.36,
+        "end": 11.64,
+        "whisper_word": "वा!"
+      },
+      {
+        "word": "कितना",
+        "start": 12.4,
+        "end": 13.1,
+        "whisper_word": "कितना"
+      },
+      {
+        "word": "सुंदर",
+        "start": 13.1,
+        "end": 13.5,
+        "whisper_word": "सुंदर"
+      },
+      {
+        "word": "पेड़",
+        "start": 13.5,
+        "end": 13.8,
+        "whisper_word": "पेड"
+      },
+      {
+        "word": "है!",
+        "start": 13.8,
+        "end": 13.96,
+        "whisper_word": "है!"
+      }
+    ]
+  },
+  {
+    "scene_id": 2,
+    "speaker": "tree",
+    "label": "जादुई पेड़",
+    "badge_color": [
+      74,
+      210,
+      128
+    ],
+    "text": "नमस्ते गोलू! मेरे पास तुम्हारे लिए एक जादू है!",
+    "start": 14.2,
+    "end": 19.119,
+    "duration": 4.919,
+    "whisper_transcript": "नमस्ते गोलू! मेरे पास तुम्हारे लिएक जादू है!",
+    "words": [
+      {
+        "word": "नमस्ते",
+        "start": 14.2,
+        "end": 15.038
+      },
+      {
+        "word": "गोलू!",
+        "start": 15.038,
+        "end": 16.011
+      },
+      {
+        "word": "मेरे",
+        "start": 16.011,
+        "end": 16.317
+      },
+      {
+        "word": "पास",
+        "start": 16.317,
+        "end": 16.795
+      },
+      {
+        "word": "तुम्हारे",
+        "start": 16.795,
+        "end": 17.354
+      },
+      {
+        "word": "लिए",
+        "start": 17.354,
+        "end": 17.976
+      },
+      {
+        "word": "एक",
+        "start": 17.976,
+        "end": 18.282
+      },
+      {
+        "word": "जादू",
+        "start": 18.282,
+        "end": 18.796
+      },
+      {
+        "word": "है!",
+        "start": 18.796,
+        "end": 19.119
+      }
+    ]
+  },
+  {
+    "scene_id": 3,
+    "speaker": "bird",
+    "label": "चिड़िया",
+    "badge_color": [
+      255,
+      145,
+      200
+    ],
+    "text": "गोलू! मेरा घोंसला नीचे गिर गया है। मेरी मदद करो!",
+    "start": 20.8,
+    "end": 26.052,
+    "duration": 5.252,
+    "whisper_transcript": "गोलू! मेरा घोंसला नीचे गिर गया है। मेरी मदख करो!",
+    "words": [
+      {
+        "word": "गोलू!",
+        "start": 20.8,
+        "end": 21.44,
+        "whisper_word": "गोलू!"
+      },
+      {
+        "word": "मेरा",
+        "start": 22.08,
+        "end": 22.78,
+        "whisper_word": "मेरा"
+      },
+      {
+        "word": "घोंसला",
+        "start": 22.78,
+        "end": 23.28,
+        "whisper_word": "घोंसला"
+      },
+      {
+        "word": "नीचे",
+        "start": 23.28,
+        "end": 23.68,
+        "whisper_word": "नीचे"
+      },
+      {
+        "word": "गिर",
+        "start": 23.68,
+        "end": 23.88,
+        "whisper_word": "गिर"
+      },
+      {
+        "word": "गया",
+        "start": 23.88,
+        "end": 24.08,
+        "whisper_word": "गया"
+      },
+      {
+        "word": "है।",
+        "start": 24.08,
+        "end": 25.02,
+        "whisper_word": "है।"
+      },
+      {
+        "word": "मेरी",
+        "start": 25.02,
+        "end": 25.6,
+        "whisper_word": "मेरी"
+      },
+      {
+        "word": "मदद",
+        "start": 25.6,
+        "end": 25.92,
+        "whisper_word": "मदख"
+      },
+      {
+        "word": "करो!",
+        "start": 25.92,
+        "end": 26.2,
+        "whisper_word": "करो!"
+      }
+    ]
+  },
+  {
+    "scene_id": 3,
+    "speaker": "golu",
+    "label": "गोलू",
+    "badge_color": [
+      96,
+      178,
+      255
+    ],
+    "text": "चिंता मत करो, मैं मदद करूँगा!",
+    "start": 26.352,
+    "end": 28.583,
+    "duration": 2.231,
+    "whisper_transcript": "जिन्ता मत करो, मैं मदद करूँगा!",
+    "words": [
+      {
+        "word": "चिंता",
+        "start": 26.352,
+        "end": 26.992,
+        "whisper_word": "जिन्ता"
+      },
+      {
+        "word": "मत",
+        "start": 26.992,
+        "end": 27.192,
+        "whisper_word": "मत"
+      },
+      {
+        "word": "करो,",
+        "start": 27.192,
+        "end": 27.472,
+        "whisper_word": "करो,"
+      },
+      {
+        "word": "मैं",
+        "start": 27.752,
+        "end": 27.972,
+        "whisper_word": "मैं"
+      },
+      {
+        "word": "मदद",
+        "start": 27.972,
+        "end": 28.312,
+        "whisper_word": "मदद"
+      },
+      {
+        "word": "करूँगा!",
+        "start": 28.312,
+        "end": 28.792,
+        "whisper_word": "करूँगा!"
+      }
+    ]
+  },
+  {
+    "scene_id": 4,
+    "speaker": "bird",
+    "label": "चिड़िया",
+    "badge_color": [
+      255,
+      145,
+      200
+    ],
+    "text": "धन्यवाद गोलू! तुम बहुत अच्छे हो!",
+    "start": 32.4,
+    "end": 35.504,
+    "duration": 3.104,
+    "whisper_transcript": "धन्यवाद गोलू! तुम बहुत अचे हो!",
+    "words": [
+      {
+        "word": "धन्यवाद",
+        "start": 32.4,
+        "end": 33.26,
+        "whisper_word": "धन्यवाद"
+      },
+      {
+        "word": "गोलू!",
+        "start": 33.26,
+        "end": 33.6,
+        "whisper_word": "गोलू!"
+      },
+      {
+        "word": "तुम",
+        "start": 34.26,
+        "end": 34.84,
+        "whisper_word": "तुम"
+      },
+      {
+        "word": "बहुत",
+        "start": 34.84,
+        "end": 35.16,
+        "whisper_word": "बहुत"
+      },
+      {
+        "word": "अच्छे",
+        "start": 35.16,
+        "end": 35.48,
+        "whisper_word": "अचे"
+      },
+      {
+        "word": "हो!",
+        "start": 35.48,
+        "end": 35.64,
+        "whisper_word": "हो!"
+      }
+    ]
+  },
+  {
+    "scene_id": 5,
+    "speaker": "tree",
+    "label": "जादुई पेड़",
+    "badge_color": [
+      74,
+      210,
+      128
+    ],
+    "text": "गोलू, तुम्हारे अच्छे काम के लिए यह उपहार!",
+    "start": 40.9,
+    "end": 44.328,
+    "duration": 3.428,
+    "whisper_transcript": "गोलू, तुम्हारे च्छे काम के लिए यह पहार!",
+    "words": [
+      {
+        "word": "गोलू,",
+        "start": 40.9,
+        "end": 41.58,
+        "whisper_word": "गोलू,"
+      },
+      {
+        "word": "तुम्हारे",
+        "start": 41.68,
+        "end": 42.2,
+        "whisper_word": "तुम्हारे"
+      },
+      {
+        "word": "अच्छे",
+        "start": 42.2,
+        "end": 42.68,
+        "whisper_word": "च्छे"
+      },
+      {
+        "word": "काम",
+        "start": 42.68,
+        "end": 43.04,
+        "whisper_word": "काम"
+      },
+      {
+        "word": "के",
+        "start": 43.04,
+        "end": 43.3,
+        "whisper_word": "के"
+      },
+      {
+        "word": "लिए",
+        "start": 43.3,
+        "end": 43.54,
+        "whisper_word": "लिए"
+      },
+      {
+        "word": "यह",
+        "start": 43.54,
+        "end": 43.84,
+        "whisper_word": "यह"
+      },
+      {
+        "word": "उपहार!",
+        "start": 43.84,
+        "end": 44.52,
+        "whisper_word": "पहार!"
+      }
+    ]
+  },
+  {
+    "scene_id": 5,
+    "speaker": "golu",
+    "label": "गोलू",
+    "badge_color": [
+      96,
+      178,
+      255
+    ],
+    "text": "वाह! धन्यवाद!",
+    "start": 45.8,
+    "end": 47.916,
+    "duration": 2.116,
+    "whisper_transcript": "वा! दन्यवाद!",
+    "words": [
+      {
+        "word": "वाह!",
+        "start": 45.8,
+        "end": 46.36,
+        "whisper_word": "वा!"
+      },
+      {
+        "word": "धन्यवाद!",
+        "start": 46.92,
+        "end": 48.1,
+        "whisper_word": "दन्यवाद!"
+      }
+    ]
+  },
+  {
+    "scene_id": 6,
+    "speaker": "mom",
+    "label": "माँ हाथी",
+    "badge_color": [
+      244,
+      114,
+      182
+    ],
+    "text": "बेटा, दूसरों की मदद करना सबसे अच्छी बात है।",
+    "start": 50.6,
+    "end": 54.811,
+    "duration": 4.211,
+    "whisper_transcript": "बेटा, दूसरों की मदद करना सबसे अच्छी बात हे",
+    "words": [
+      {
+        "word": "बेटा,",
+        "start": 50.6,
+        "end": 51.44,
+        "whisper_word": "बेटा,"
+      },
+      {
+        "word": "दूसरों",
+        "start": 51.76,
+        "end": 52.48,
+        "whisper_word": "दूसरों"
+      },
+      {
+        "word": "की",
+        "start": 52.48,
+        "end": 52.56,
+        "whisper_word": "की"
+      },
+      {
+        "word": "मदद",
+        "start": 52.54,
+        "end": 52.88,
+        "whisper_word": "मदद"
+      },
+      {
+        "word": "करना",
+        "start": 52.88,
+        "end": 53.34,
+        "whisper_word": "करना"
+      },
+      {
+        "word": "सबसे",
+        "start": 53.34,
+        "end": 53.96,
+        "whisper_word": "सबसे"
+      },
+      {
+        "word": "अच्छी",
+        "start": 53.96,
+        "end": 54.44,
+        "whisper_word": "अच्छी"
+      },
+      {
+        "word": "बात",
+        "start": 54.44,
+        "end": 54.8,
+        "whisper_word": "बात"
+      },
+      {
+        "word": "है।",
+        "start": 54.8,
+        "end": 54.96,
+        "whisper_word": "हे"
+      }
+    ]
+  },
+  {
+    "scene_id": 6,
+    "speaker": "narrator",
+    "label": "कथावाचक",
+    "badge_color": [
+      255,
+      196,
+      61
+    ],
+    "text": "सीख: दूसरों की मदद करने से सच्ची खुशी मिलती है!",
+    "start": 54.961,
+    "end": 58.557,
+    "duration": 3.596,
+    "whisper_transcript": "सीख, दूसरो की मदख करने से सच्ची खुशी मिलती है!",
+    "words": [
+      {
+        "word": "सीख:",
+        "start": 54.961,
+        "end": 55.581,
+        "whisper_word": "सीख,"
+      },
+      {
+        "word": "दूसरों",
+        "start": 56.021,
+        "end": 56.521,
+        "whisper_word": "दूसरो"
+      },
+      {
+        "word": "की",
+        "start": 56.521,
+        "end": 56.661,
+        "whisper_word": "की"
+      },
+      {
+        "word": "मदद",
+        "start": 56.661,
+        "end": 56.961,
+        "whisper_word": "मदख"
+      },
+      {
+        "word": "करने",
+        "start": 56.961,
+        "end": 57.221,
+        "whisper_word": "करने"
+      },
+      {
+        "word": "से",
+        "start": 57.221,
+        "end": 57.441,
+        "whisper_word": "से"
+      },
+      {
+        "word": "सच्ची",
+        "start": 57.441,
+        "end": 57.861,
+        "whisper_word": "सच्ची"
+      },
+      {
+        "word": "खुशी",
+        "start": 57.861,
+        "end": 58.201,
+        "whisper_word": "खुशी"
+      },
+      {
+        "word": "मिलती",
+        "start": 58.201,
+        "end": 58.541,
+        "whisper_word": "मिलती"
+      },
+      {
+        "word": "है!",
+        "start": 58.541,
+        "end": 58.701,
+        "whisper_word": "है!"
+      }
+    ]
+  }
+]

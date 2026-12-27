@@ -1,0 +1,142 @@
+[
+  {
+    "scene_id": 1,
+    "speaker": "narrator",
+    "label": "कथावाचक",
+    "badge_color": [
+      255,
+      196,
+      61
+    ],
+    "text": "एक सुंदर जंगल में गोलू नाम का नन्हा हाथी रहता था।",
+    "start": 1.2,
+    "end": 5.114,
+    "duration": 3.914
+  },
+  {
+    "scene_id": 2,
+    "speaker": "golu",
+    "label": "गोलू",
+    "badge_color": [
+      96,
+      178,
+      255
+    ],
+    "text": "अरे वाह! कितना सुंदर पेड़ है!",
+    "start": 10.9,
+    "end": 13.85,
+    "duration": 2.95
+  },
+  {
+    "scene_id": 2,
+    "speaker": "tree",
+    "label": "जादुई पेड़",
+    "badge_color": [
+      74,
+      210,
+      128
+    ],
+    "text": "नमस्ते गोलू! मेरे पास तुम्हारे लिए एक जादू है!",
+    "start": 14.2,
+    "end": 19.119,
+    "duration": 4.919
+  },
+  {
+    "scene_id": 3,
+    "speaker": "bird",
+    "label": "चिड़िया",
+    "badge_color": [
+      255,
+      145,
+      200
+    ],
+    "text": "गोलू! मेरा घोंसला नीचे गिर गया है। मेरी मदद करो!",
+    "start": 20.8,
+    "end": 26.052,
+    "duration": 5.252
+  },
+  {
+    "scene_id": 3,
+    "speaker": "golu",
+    "label": "गोलू",
+    "badge_color": [
+      96,
+      178,
+      255
+    ],
+    "text": "चिंता मत करो, मैं मदद करूँगा!",
+    "start": 26.352,
+    "end": 28.583,
+    "duration": 2.231
+  },
+  {
+    "scene_id": 4,
+    "speaker": "bird",
+    "label": "चिड़िया",
+    "badge_color": [
+      255,
+      145,
+      200
+    ],
+    "text": "धन्यवाद गोलू! तुम बहुत अच्छे हो!",
+    "start": 32.4,
+    "end": 35.504,
+    "duration": 3.104
+  },
+  {
+    "scene_id": 5,
+    "speaker": "tree",
+    "label": "जादुई पेड़",
+    "badge_color": [
+      74,
+      210,
+      128
+    ],
+    "text": "गोलू, तुम्हारे अच्छे काम के लिए यह उपहार!",
+    "start": 40.9,
+    "end": 44.328,
+    "duration": 3.428
+  },
+  {
+    "scene_id": 5,
+    "speaker": "golu",
+    "label": "गोलू",
+    "badge_color": [
+      96,
+      178,
+      255
+    ],
+    "text": "वाह! धन्यवाद!",
+    "start": 45.8,
+    "end": 47.916,
+    "duration": 2.116
+  },
+  {
+    "scene_id": 6,
+    "speaker": "mom",
+    "label": "माँ हाथी",
+    "badge_color": [
+      244,
+      114,
+      182
+    ],
+    "text": "बेटा, दूसरों की मदद करना सबसे अच्छी बात है।",
+    "start": 50.6,
+    "end": 54.811,
+    "duration": 4.211
+  },
+  {
+    "scene_id": 6,
+    "speaker": "narrator",
+    "label": "कथावाचक",
+    "badge_color": [
+      255,
+      196,
+      61
+    ],
+    "text": "सीख: दूसरों की मदद करने से सच्ची खुशी मिलती है!",
+    "start": 54.961,
+    "end": 58.557,
+    "duration": 3.596
+  }
+]
